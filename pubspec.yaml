@@ -1,0 +1,56 @@
+name: my_app
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core BLoC for state management
+  flutter_bloc: ^8.1.6
+
+  # Google APIs
+  googleapis: ^15.0.0
+  googleapis_auth: ^1.6.0
+
+  # Value equality
+  equatable: ^2.0.5
+
+  # YouTube Player (for video)
+  youtube_player_flutter: ^9.0.0
+
+  # YouTube metadata fetching
+  youtube_explode_dart: ^3.0.5
+
+  # WebView for solving YouTube signature ciphers
+  webview_flutter: ^4.8.0
+
+  # Audio playback
+  just_audio: ^0.9.36
+
+  # Audio session management for background audio
+  audio_session: ^0.1.18
+
+  # For downloading files
+  dio: ^5.5.0+1
+
+  # For finding local paths
+  path_provider: ^2.1.5
+  http: ^1.6.0
+  path: ^1.9.1
+  provider: ^6.1.5+1
+  cloud_functions: ^6.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
